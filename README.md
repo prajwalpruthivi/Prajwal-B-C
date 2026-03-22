@@ -1,5 +1,7 @@
 Computer Science postgraduate with expertise in Python, Java, SQL,unix, HTML CSS and Microsoft office 365.<br/> 
+
 Skilled in machine learning, cloud computing, and data analytics.<br/>
+
 eager to apply academic knowledge and project experience.<br/>
 to develop innovative software and data-driven solutions.<br/>
 
